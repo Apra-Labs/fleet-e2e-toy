@@ -48,3 +48,4 @@ Node.js + Express + TypeScript, in-memory store, Jest + supertest for tests.
 ## License
 
 MIT
+Proof note C: this line was added by a knowledge-bank-off sprint.
