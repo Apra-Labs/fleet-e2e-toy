@@ -48,3 +48,5 @@ Node.js + Express + TypeScript, in-memory store, Jest + supertest for tests.
 ## License
 
 MIT
+
+GET /health returns HTTP 200 with JSON body {"status":"ok"}
