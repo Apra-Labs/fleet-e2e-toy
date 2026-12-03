@@ -1,0 +1,4223 @@
+{
+  "version": 3,
+  "provenance": {
+    "branch": "pr912-proof-base"
+  },
+  "entries": [
+    {
+      "id": "a2c5df69-deba-43af-8a34-5f3c842178d5",
+      "type": "knowledge",
+      "title": "Bible size padding entry 1: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 1 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "55fc8b5c-eb7d-46dc-aed5-335cac83d57e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 2: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 2 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "bfad09a4-82ca-404a-ba18-e2c65c4138f0",
+      "type": "knowledge",
+      "title": "Bible size padding entry 3: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 3 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3e528876-821d-438b-9b09-3ea0c41a5334",
+      "type": "knowledge",
+      "title": "Bible size padding entry 4: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 4 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "835481cb-ae9a-4395-bc33-b8bb280d8206",
+      "type": "knowledge",
+      "title": "Bible size padding entry 5: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 5 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a0a25bc7-bb54-4a92-bfeb-2684e5097ede",
+      "type": "knowledge",
+      "title": "Bible size padding entry 6: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 6 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "0356682e-fba9-4b63-bf68-74e83f6a4f58",
+      "type": "knowledge",
+      "title": "Bible size padding entry 7: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 7 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6e4bf1cb-d220-441d-b132-556b30a9c9e9",
+      "type": "knowledge",
+      "title": "Bible size padding entry 8: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 8 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "235d5afc-8d27-4a4f-8ddd-8c1a657cfed1",
+      "type": "knowledge",
+      "title": "Bible size padding entry 9: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 9 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2563cc04-295a-4317-9261-9f06958f2733",
+      "type": "knowledge",
+      "title": "Bible size padding entry 10: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 10 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "03c1749f-b592-492b-a696-8804928b46dd",
+      "type": "knowledge",
+      "title": "Bible size padding entry 11: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 11 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "830d4fd1-7243-4adb-905d-84753ebdba01",
+      "type": "knowledge",
+      "title": "Bible size padding entry 12: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 12 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c188a738-a2eb-4673-aa6c-78598ac667fb",
+      "type": "knowledge",
+      "title": "Bible size padding entry 13: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 13 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1e1fbb69-a965-4d7a-a252-bf31fcf07ab1",
+      "type": "knowledge",
+      "title": "Bible size padding entry 14: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 14 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "fd99b345-8ec2-4a51-b797-bfd4876bd185",
+      "type": "knowledge",
+      "title": "Bible size padding entry 15: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 15 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "32d45768-785b-4fe9-8a73-45977c44f824",
+      "type": "knowledge",
+      "title": "Bible size padding entry 16: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 16 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "cfe91d3c-4957-4e02-8b9a-5f8573ba94a8",
+      "type": "knowledge",
+      "title": "Bible size padding entry 17: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 17 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3d0846d3-ab82-4428-aa4a-d16947e09b8f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 18: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 18 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f1eda0e1-a8d5-4c26-8ae1-4de111843fcf",
+      "type": "knowledge",
+      "title": "Bible size padding entry 19: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 19 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6e674942-6bb0-44c5-9ed8-5d3d03dbb50d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 20: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 20 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "0d6a07db-0c68-46d5-8abe-4f44095b7cd5",
+      "type": "knowledge",
+      "title": "Bible size padding entry 21: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 21 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "437bf7fa-872d-48b6-8872-899fab4fa734",
+      "type": "knowledge",
+      "title": "Bible size padding entry 22: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 22 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "98133c6c-bdb7-41c9-83da-3b1f92606941",
+      "type": "knowledge",
+      "title": "Bible size padding entry 23: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 23 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d3013144-3673-43c7-b3fd-50428ed6a185",
+      "type": "knowledge",
+      "title": "Bible size padding entry 24: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 24 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "31f157af-b427-4bfb-b8dc-3e68cc0e40df",
+      "type": "knowledge",
+      "title": "Bible size padding entry 25: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 25 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "9e3cb996-078d-4d56-b5b5-0f4d1c90842e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 26: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 26 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "eba3c5d6-289f-49ac-8dab-efa2d09be2cb",
+      "type": "knowledge",
+      "title": "Bible size padding entry 27: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 27 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3d75aec2-2f29-48de-98c6-250ae57dd944",
+      "type": "knowledge",
+      "title": "Bible size padding entry 28: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 28 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "9fb13423-f381-48df-8418-dc12bbd32d39",
+      "type": "knowledge",
+      "title": "Bible size padding entry 29: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 29 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "9e4bb295-6ddd-4439-9fd7-a028f20e8d99",
+      "type": "knowledge",
+      "title": "Bible size padding entry 30: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 30 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a9d555c6-2dc3-4680-98e1-00368e704bae",
+      "type": "knowledge",
+      "title": "Bible size padding entry 31: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 31 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2dd23fa8-5dd6-4f79-8cdf-aea8e1a3337e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 32: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 32 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f9ba8e06-6541-420e-9d09-b38ff8102784",
+      "type": "knowledge",
+      "title": "Bible size padding entry 33: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 33 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "b126ad0c-9e3f-4d41-9e83-9db485959612",
+      "type": "knowledge",
+      "title": "Bible size padding entry 34: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 34 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "ac44df6b-4f78-4936-a326-c9fb9d2a59c6",
+      "type": "knowledge",
+      "title": "Bible size padding entry 35: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 35 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "ff010535-489a-4cec-92ac-832f8bcf7a18",
+      "type": "knowledge",
+      "title": "Bible size padding entry 36: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 36 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "cf37e455-e8bf-4374-a772-6bd164f73690",
+      "type": "knowledge",
+      "title": "Bible size padding entry 37: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 37 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "ea3056b6-f3a8-41e5-8f8e-80054c9350b0",
+      "type": "knowledge",
+      "title": "Bible size padding entry 38: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 38 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "38092e1b-2649-43c7-86c3-b58ca84908f3",
+      "type": "knowledge",
+      "title": "Bible size padding entry 39: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 39 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "00558cc0-96ad-4e96-ae96-fb0973830c4c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 40: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 40 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "33005ad4-8ee8-4ad1-a8ec-41e3138600cd",
+      "type": "knowledge",
+      "title": "Bible size padding entry 41: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 41 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "71bb39c1-00da-4070-86dc-59d0ab083116",
+      "type": "knowledge",
+      "title": "Bible size padding entry 42: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 42 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e4fc87a1-d11d-4218-9d4f-ceec4e0b2baa",
+      "type": "knowledge",
+      "title": "Bible size padding entry 43: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 43 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "81993764-62b0-4803-aef7-0d74b2867425",
+      "type": "knowledge",
+      "title": "Bible size padding entry 44: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 44 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f4101b7b-e4c3-4d06-baf0-217f2d95f910",
+      "type": "knowledge",
+      "title": "Bible size padding entry 45: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 45 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "43911280-44c1-4bcd-8754-e733bac4e1fb",
+      "type": "knowledge",
+      "title": "Bible size padding entry 46: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 46 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6efa0c6c-8049-4739-a015-9965b414606b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 47: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 47 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1c0c66ad-4460-4495-8924-7c8de0db93d3",
+      "type": "knowledge",
+      "title": "Bible size padding entry 48: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 48 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "89d08dd5-0775-4239-b872-82488912db3b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 49: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 49 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e0868e19-4909-45f9-b4f6-960bc62bd39b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 50: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 50 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a083bcb7-4b81-4211-b520-1797e7fc14da",
+      "type": "knowledge",
+      "title": "Bible size padding entry 51: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 51 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "cc6e760e-79d2-4fc7-9858-4d758e1e2d5f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 52: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 52 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "26d3d5cc-a4f9-41e0-bdcf-3e2fec900991",
+      "type": "knowledge",
+      "title": "Bible size padding entry 53: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 53 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7dd065a3-1eba-47a3-8843-6f56a96a00cf",
+      "type": "knowledge",
+      "title": "Bible size padding entry 54: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 54 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "02fe2080-2010-44ab-97ec-c1d6ef5a62c6",
+      "type": "knowledge",
+      "title": "Bible size padding entry 55: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 55 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1ad6e7a6-b243-42d8-9469-1e1f3a0abdb2",
+      "type": "knowledge",
+      "title": "Bible size padding entry 56: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 56 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "cbea8a37-2d46-4ee2-a5b2-a53602c7f1ff",
+      "type": "knowledge",
+      "title": "Bible size padding entry 57: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 57 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "20ebda24-9e11-4ad4-bc3f-eaa5787954c2",
+      "type": "knowledge",
+      "title": "Bible size padding entry 58: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 58 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "719bea84-f547-4416-be34-0beaa18e4c23",
+      "type": "knowledge",
+      "title": "Bible size padding entry 59: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 59 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "bdcd764e-e2fd-40a7-a313-446b2389346a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 60: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 60 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "05e6d8c0-e995-4c84-932c-a6ced5c4e2a5",
+      "type": "knowledge",
+      "title": "Bible size padding entry 61: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 61 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4d78389c-1c23-4c11-90c4-33219c4fe3ad",
+      "type": "knowledge",
+      "title": "Bible size padding entry 62: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 62 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4bebdac2-dea6-4cae-bc9a-1000ac7f57fd",
+      "type": "knowledge",
+      "title": "Bible size padding entry 63: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 63 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c6556cdd-b193-4d7b-a5a6-f01845ea9ae9",
+      "type": "knowledge",
+      "title": "Bible size padding entry 64: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 64 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "bdadc223-5985-4822-b7d6-7ed9ce4cfaa2",
+      "type": "knowledge",
+      "title": "Bible size padding entry 65: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 65 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "26bd86f1-ec1c-453f-bd1e-54a9834366ae",
+      "type": "knowledge",
+      "title": "Bible size padding entry 66: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 66 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "57bdb294-796c-4b6b-a9a6-e93de7b935b4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 67: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 67 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "198dac64-c6d0-4ea3-9821-8f1f65709e8c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 68: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 68 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "68d76489-ba89-4004-9183-ea8f4b1e8dd7",
+      "type": "knowledge",
+      "title": "Bible size padding entry 69: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 69 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7a4f52ae-f51a-4c8a-8c78-e1713bdd8684",
+      "type": "knowledge",
+      "title": "Bible size padding entry 70: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 70 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "928b044b-0b1d-436b-a89e-67191040b627",
+      "type": "knowledge",
+      "title": "Bible size padding entry 71: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 71 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "94f644dd-c49a-4b44-91c8-6c809baafa3a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 72: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 72 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "18a31f75-5104-4b85-94da-239d54b6a639",
+      "type": "knowledge",
+      "title": "Bible size padding entry 73: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 73 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a9f9f52d-6c56-4b40-9f21-cc4c3c7052c3",
+      "type": "knowledge",
+      "title": "Bible size padding entry 74: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 74 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3a17f9b1-3c1b-48fd-9d1b-21fd5e952c42",
+      "type": "knowledge",
+      "title": "Bible size padding entry 75: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 75 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f22668d9-7b01-4fbb-abb6-4d2cec70d1d0",
+      "type": "knowledge",
+      "title": "Bible size padding entry 76: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 76 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2b96f207-aac7-4e50-8c03-fef57553f85a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 77: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 77 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "625deb5f-0bfe-4a4e-96ea-4ba7ec628690",
+      "type": "knowledge",
+      "title": "Bible size padding entry 78: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 78 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e6824bf4-217c-45ed-be17-71f706f25118",
+      "type": "knowledge",
+      "title": "Bible size padding entry 79: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 79 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e939eb60-8ed0-4d14-9f7c-1da23f61f88d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 80: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 80 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "eb5ed496-2ecc-409b-91d6-d44bb04a408b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 81: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 81 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "9fd54ea2-ed03-4f83-9982-a3e5de50a62b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 82: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 82 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4ed398f5-dfa8-408e-8f4e-ced7e1efaf91",
+      "type": "knowledge",
+      "title": "Bible size padding entry 83: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 83 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3fe33cbc-bd18-4d6a-ad26-26126ebf46ca",
+      "type": "knowledge",
+      "title": "Bible size padding entry 84: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 84 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "cbf36084-71c9-42b4-8fb0-6141683d48e1",
+      "type": "knowledge",
+      "title": "Bible size padding entry 85: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 85 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "fdbc2e02-57f4-4b71-b34b-312178528420",
+      "type": "knowledge",
+      "title": "Bible size padding entry 86: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 86 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "b6cdf837-e0a9-42d1-a669-6411bb8a6293",
+      "type": "knowledge",
+      "title": "Bible size padding entry 87: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 87 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "14f2a998-dacf-4594-8ac7-168afd6fc703",
+      "type": "knowledge",
+      "title": "Bible size padding entry 88: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 88 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a6621cab-68f2-4d6e-af16-43cff67a01fe",
+      "type": "knowledge",
+      "title": "Bible size padding entry 89: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 89 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "73cbdb04-e6fc-42fc-af1e-e03c7b8b2582",
+      "type": "knowledge",
+      "title": "Bible size padding entry 90: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 90 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "bd6329e8-617d-49a6-b2a0-c4b2a4afb1c6",
+      "type": "knowledge",
+      "title": "Bible size padding entry 91: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 91 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d164b9dc-2df3-4de8-8d74-1595bc5b4581",
+      "type": "knowledge",
+      "title": "Bible size padding entry 92: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 92 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "76da92dc-d51f-4220-8981-871cdbbfcf24",
+      "type": "knowledge",
+      "title": "Bible size padding entry 93: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 93 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "75a0d44e-5948-40f2-8804-764d2a1d41f6",
+      "type": "knowledge",
+      "title": "Bible size padding entry 94: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 94 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "82ed7bf1-86c5-4728-84e1-d003807996e3",
+      "type": "knowledge",
+      "title": "Bible size padding entry 95: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 95 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d18a3703-d01b-409b-9963-7c5bbfcc100d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 96: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 96 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4f7d96b3-901a-4650-b91e-5af82396d89a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 97: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 97 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4baf7f0d-ee0f-4553-8b01-0425818725ce",
+      "type": "knowledge",
+      "title": "Bible size padding entry 98: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 98 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6fa72809-fc9c-41b4-a546-373212709c51",
+      "type": "knowledge",
+      "title": "Bible size padding entry 99: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 99 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e316f514-977e-4135-b20a-2d77b0dd5929",
+      "type": "knowledge",
+      "title": "Bible size padding entry 100: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 100 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "933e71e2-df1a-4b27-8239-2f800941588c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 101: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 101 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "fff47ae2-8ac2-4614-b192-c36888f7fc59",
+      "type": "knowledge",
+      "title": "Bible size padding entry 102: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 102 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "ed85a740-51db-4a56-b935-5d5519f0d5b5",
+      "type": "knowledge",
+      "title": "Bible size padding entry 103: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 103 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "0383f48a-ae05-47bb-927f-146de92c5c55",
+      "type": "knowledge",
+      "title": "Bible size padding entry 104: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 104 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7d835163-d3ef-494b-90a5-5afc5b8e0680",
+      "type": "knowledge",
+      "title": "Bible size padding entry 105: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 105 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2666c6e4-7af0-439a-b0cc-adef6aca328b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 106: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 106 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e3b53194-0191-4c5f-b439-6a5d83d80759",
+      "type": "knowledge",
+      "title": "Bible size padding entry 107: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 107 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1edd7126-2c3f-4208-b44c-29f09fb75d16",
+      "type": "knowledge",
+      "title": "Bible size padding entry 108: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 108 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "ee347af1-dd86-49aa-bd3b-a0bceeb563a5",
+      "type": "knowledge",
+      "title": "Bible size padding entry 109: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 109 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d4e5b113-f85b-40ee-af1d-155f3eed2787",
+      "type": "knowledge",
+      "title": "Bible size padding entry 110: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 110 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a9440fd0-dd78-4e86-8c14-86e18cf7b23c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 111: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 111 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c19d6c9e-e526-486a-890a-679234e4d397",
+      "type": "knowledge",
+      "title": "Bible size padding entry 112: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 112 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f198cab3-efc7-4dab-8875-518e15d7dc9f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 113: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 113 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "005db115-78f4-45ed-b1a2-85594dea9fb8",
+      "type": "knowledge",
+      "title": "Bible size padding entry 114: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 114 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "8c5eee2e-3f8d-4ee3-86fa-9a2e575db40c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 115: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 115 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "daca0b9a-dc89-4ce9-98e8-9a1288b8e1d1",
+      "type": "knowledge",
+      "title": "Bible size padding entry 116: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 116 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4372b9d1-e166-4f85-b743-14538bb7f7f0",
+      "type": "knowledge",
+      "title": "Bible size padding entry 117: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 117 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "83f1ad65-e969-4132-ad3e-a00e4c964a1c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 118: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 118 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c44cf8cb-66c2-4957-a2c9-1377db208b30",
+      "type": "knowledge",
+      "title": "Bible size padding entry 119: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 119 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "27ab3a96-1b1c-4acb-a31f-b63c714ba75e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 120: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 120 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4b06970b-1205-487a-a364-86094531cf9d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 121: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 121 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f3da05c5-c0ae-4301-91a2-66915516d716",
+      "type": "knowledge",
+      "title": "Bible size padding entry 122: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 122 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "eb636bfd-09f2-485a-93da-a383f84028eb",
+      "type": "knowledge",
+      "title": "Bible size padding entry 123: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 123 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2d956d95-3dcb-471f-8599-20f1e0ea38c4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 124: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 124 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7d797292-c7ad-4223-a59e-c9f3551585b2",
+      "type": "knowledge",
+      "title": "Bible size padding entry 125: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 125 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "b7bec60e-76d8-4ba8-99f3-b350f74cb70d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 126: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 126 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "315e67dc-b9be-4827-951d-c152cb572e25",
+      "type": "knowledge",
+      "title": "Bible size padding entry 127: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 127 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "caaad0b2-d9ee-4a18-a330-ea6b5a3bb16f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 128: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 128 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7f876485-3b83-4a6b-a517-2f36b59a94dc",
+      "type": "knowledge",
+      "title": "Bible size padding entry 129: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 129 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "292e6d4b-8520-48b7-a6c3-15bfb738f0a7",
+      "type": "knowledge",
+      "title": "Bible size padding entry 130: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 130 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "489a97aa-568d-4b3a-b3b2-91842e6ead00",
+      "type": "knowledge",
+      "title": "Bible size padding entry 131: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 131 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "277f2185-3fb8-44ad-b751-8660f9cbaf32",
+      "type": "knowledge",
+      "title": "Bible size padding entry 132: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 132 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7332cab7-942b-4c38-9178-a3a98e52c05b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 133: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 133 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7c09b4e7-e154-4d59-a33b-c1b5b981a1c1",
+      "type": "knowledge",
+      "title": "Bible size padding entry 134: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 134 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4b69b5b1-5f63-4c67-b7c9-9e9f3f57147b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 135: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 135 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "00b942a3-0fbe-4b6a-bdf2-767b8dd130bb",
+      "type": "knowledge",
+      "title": "Bible size padding entry 136: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 136 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3e2ccb80-b77e-44b9-a3e1-35549155a979",
+      "type": "knowledge",
+      "title": "Bible size padding entry 137: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 137 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "02217d54-6d85-4379-a35a-b7c4b725b9db",
+      "type": "knowledge",
+      "title": "Bible size padding entry 138: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 138 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "87ddd083-d18a-4afd-a7a5-eaf24cbbf0bc",
+      "type": "knowledge",
+      "title": "Bible size padding entry 139: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 139 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "637be7b1-5d47-446e-a9ce-90f381b7a309",
+      "type": "knowledge",
+      "title": "Bible size padding entry 140: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 140 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "5aae7795-9331-43e5-b4f8-66e6b819294b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 141: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 141 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "cd388a1b-4c7b-4add-a648-9b081b8d801f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 142: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 142 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "157a1bea-4f2a-4d90-96d0-e41016e8e035",
+      "type": "knowledge",
+      "title": "Bible size padding entry 143: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 143 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "572d7013-3b2e-44c8-bac0-7c53ec5852c9",
+      "type": "knowledge",
+      "title": "Bible size padding entry 144: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 144 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "644c748a-017e-421f-a782-b6e1114024a0",
+      "type": "knowledge",
+      "title": "Bible size padding entry 145: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 145 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c323b239-d941-4994-8e6d-cd190eee039a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 146: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 146 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7174aa77-def0-4331-afab-0d57368eb6e0",
+      "type": "knowledge",
+      "title": "Bible size padding entry 147: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 147 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "62f84dec-8ffd-47db-9ed7-996cce237d28",
+      "type": "knowledge",
+      "title": "Bible size padding entry 148: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 148 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3b201ef1-e4ab-4733-8a3c-2a5fa0823587",
+      "type": "knowledge",
+      "title": "Bible size padding entry 149: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 149 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f8171f22-875b-4e2c-b5a4-cf72eb297650",
+      "type": "knowledge",
+      "title": "Bible size padding entry 150: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 150 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c98da858-5b16-4733-91e7-bcc1c468e42d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 151: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 151 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e7a39c72-43ca-4229-9139-9cc654018ab7",
+      "type": "knowledge",
+      "title": "Bible size padding entry 152: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 152 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2476c0de-725e-4f12-97b4-d602a9b79a99",
+      "type": "knowledge",
+      "title": "Bible size padding entry 153: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 153 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "abc9ebb2-008a-4009-80f4-83d01295f349",
+      "type": "knowledge",
+      "title": "Bible size padding entry 154: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 154 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "94f5e1fa-2cea-4c8f-ab2a-4185001f455a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 155: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 155 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "693d39b8-2800-4b9e-abc9-cd82d7301798",
+      "type": "knowledge",
+      "title": "Bible size padding entry 156: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 156 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a797bb37-4b38-4975-9f37-c9846d13de2b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 157: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 157 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "9229115d-e0c5-40b3-8f0e-513ddcdc401b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 158: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 158 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "df156971-9125-4af5-9051-454c6f162f08",
+      "type": "knowledge",
+      "title": "Bible size padding entry 159: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 159 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1e4c09d2-4846-4830-b653-d230ff4ecf20",
+      "type": "knowledge",
+      "title": "Bible size padding entry 160: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 160 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4b32d223-6aab-4b53-803c-6b73b78c37a0",
+      "type": "knowledge",
+      "title": "Bible size padding entry 161: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 161 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "90e6a45e-154a-4860-b82a-deb69f79f435",
+      "type": "knowledge",
+      "title": "Bible size padding entry 162: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 162 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e2d11015-cf2c-4d6c-bff2-4397df64dfe4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 163: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 163 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "903b3891-1974-46da-8e52-2f3ed440ae3b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 164: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 164 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "fb53da7b-95e9-464b-a3fc-9a3bd8f9c7c4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 165: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 165 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "8b17d8a8-4ee8-466c-9159-efa8f30bed1b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 166: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 166 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6ca1cc61-366f-4cad-9c40-cbf85ee4ca84",
+      "type": "knowledge",
+      "title": "Bible size padding entry 167: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 167 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "df5a24e2-df7e-41ed-b645-d4aa50277348",
+      "type": "knowledge",
+      "title": "Bible size padding entry 168: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 168 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "5bfa4f1d-5587-40d4-8b13-e341dd119c5f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 169: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 169 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "74f24237-a3ea-4392-9134-242ca4fa70a2",
+      "type": "knowledge",
+      "title": "Bible size padding entry 170: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 170 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "948d7ad1-927c-430a-aec3-df01779f8453",
+      "type": "knowledge",
+      "title": "Bible size padding entry 171: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 171 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "694f1bce-130c-4800-ab98-c6ad0732d526",
+      "type": "knowledge",
+      "title": "Bible size padding entry 172: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 172 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "beaf6ef5-82ea-4ea8-9a03-69cd59d1286d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 173: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 173 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "b4f5d7a8-eadf-42f5-9ecb-1441cc966197",
+      "type": "knowledge",
+      "title": "Bible size padding entry 174: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 174 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f778d08d-d2c3-4922-abca-edd2c1baa46e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 175: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 175 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7bdbae18-3a5b-4c68-82fb-03e6295ea0f2",
+      "type": "knowledge",
+      "title": "Bible size padding entry 176: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 176 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1b572d1f-c332-45da-aaaa-7b2c530335fa",
+      "type": "knowledge",
+      "title": "Bible size padding entry 177: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 177 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "05d4727e-ba93-4233-8396-95f64a154947",
+      "type": "knowledge",
+      "title": "Bible size padding entry 178: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 178 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "09d50b36-8cbd-447c-b8bb-520883439f44",
+      "type": "knowledge",
+      "title": "Bible size padding entry 179: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 179 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "534fd1b9-0745-4942-a8a2-d9b0557018d7",
+      "type": "knowledge",
+      "title": "Bible size padding entry 180: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 180 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "394ba3c2-a739-42a3-acb2-79615b7af595",
+      "type": "knowledge",
+      "title": "Bible size padding entry 181: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 181 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d0124ad9-8f44-4596-a035-e357d5e8e765",
+      "type": "knowledge",
+      "title": "Bible size padding entry 182: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 182 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "906b2b97-171c-43c8-a2f6-b56575280bb8",
+      "type": "knowledge",
+      "title": "Bible size padding entry 183: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 183 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d9eb2e9b-05c7-415c-a33a-353aee42c045",
+      "type": "knowledge",
+      "title": "Bible size padding entry 184: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 184 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "51d6a91d-cea9-4e05-a3c8-f06fbe19672a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 185: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 185 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "5da2ec72-4b2d-4492-bb6d-50bfd5370928",
+      "type": "knowledge",
+      "title": "Bible size padding entry 186: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 186 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "89938269-8894-4dd8-af94-e3b4368bf50c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 187: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 187 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d6468e66-9727-451a-b70a-97bca6593b65",
+      "type": "knowledge",
+      "title": "Bible size padding entry 188: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 188 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "388b0ab3-e76e-4843-9689-ee400bf353b4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 189: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 189 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f4f76708-de43-4229-adc1-b86dd58c973a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 190: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 190 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "0c2d81b3-8254-4175-8932-5c2a7579f97f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 191: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 191 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "32dcca84-19fe-44d2-9661-58600dd783b8",
+      "type": "knowledge",
+      "title": "Bible size padding entry 192: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 192 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "268e5e43-6f97-418b-8b7e-f709b06f0614",
+      "type": "knowledge",
+      "title": "Bible size padding entry 193: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 193 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "50a7028f-0a8d-41ce-95a7-7d136a64d901",
+      "type": "knowledge",
+      "title": "Bible size padding entry 194: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 194 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "88e1858b-4d2c-477e-b4f6-0f021b764039",
+      "type": "knowledge",
+      "title": "Bible size padding entry 195: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 195 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "906d9520-d62b-4c3a-95ee-463b9ca86e75",
+      "type": "knowledge",
+      "title": "Bible size padding entry 196: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 196 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7d45531a-9c3a-48f5-ab1d-394ef1e06274",
+      "type": "knowledge",
+      "title": "Bible size padding entry 197: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 197 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6df4f4ee-97ba-43f5-8e9a-5c5c23c168cf",
+      "type": "knowledge",
+      "title": "Bible size padding entry 198: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 198 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f8ce0252-ee7e-4cb3-91a7-5315a6860dfd",
+      "type": "knowledge",
+      "title": "Bible size padding entry 199: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 199 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "0f56493e-88c5-49e8-8fc3-fc2623103008",
+      "type": "knowledge",
+      "title": "Bible size padding entry 200: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 200 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7296e916-19a0-4eee-8724-6c45c0af60c6",
+      "type": "knowledge",
+      "title": "Bible size padding entry 201: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 201 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6397df9a-ce87-42b4-8ee3-e68cc7da0544",
+      "type": "knowledge",
+      "title": "Bible size padding entry 202: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 202 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "5c645ca0-1ea2-4fe8-be46-b78e65f77458",
+      "type": "knowledge",
+      "title": "Bible size padding entry 203: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 203 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c689bd47-8319-4b49-bad3-67589a359a10",
+      "type": "knowledge",
+      "title": "Bible size padding entry 204: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 204 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "51c563bd-b642-4d7f-a13b-9b798a1e1817",
+      "type": "knowledge",
+      "title": "Bible size padding entry 205: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 205 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2cef6d7b-e96e-45e0-b951-339cb0b44ddd",
+      "type": "knowledge",
+      "title": "Bible size padding entry 206: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 206 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "b86752c2-51ee-4049-8ab5-d143c7de08d7",
+      "type": "knowledge",
+      "title": "Bible size padding entry 207: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 207 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a06794cc-40d9-409e-9e5e-40c5c145edef",
+      "type": "knowledge",
+      "title": "Bible size padding entry 208: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 208 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4979d40f-4d64-41cc-8ef7-2f10b59335c4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 209: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 209 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d2bb3c6a-6020-475e-950a-4111e13e2105",
+      "type": "knowledge",
+      "title": "Bible size padding entry 210: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 210 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "14ef9db4-6195-4ca5-9f9a-4521280b2655",
+      "type": "knowledge",
+      "title": "Bible size padding entry 211: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 211 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1bf10362-39b4-4b49-906d-2db718fa3e42",
+      "type": "knowledge",
+      "title": "Bible size padding entry 212: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 212 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "8c34ad85-ab78-4cbd-9cb7-d57d2383d33b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 213: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 213 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "98e518f9-377a-450e-9e69-a2c4d2f51e2c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 214: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 214 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "ca544f2c-5b96-4170-b1c4-12f4af25f40b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 215: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 215 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "db9d9014-5e7a-4ff1-aa9d-c8bb817d9e79",
+      "type": "knowledge",
+      "title": "Bible size padding entry 216: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 216 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6efa0aac-1a70-4806-a6ae-0e646461698b",
+      "type": "knowledge",
+      "title": "Bible size padding entry 217: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 217 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "99f82b1a-91b7-439f-8d65-7b942c9760f2",
+      "type": "knowledge",
+      "title": "Bible size padding entry 218: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 218 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6f8ba6da-b6a6-4333-8f4b-5fe3b7715243",
+      "type": "knowledge",
+      "title": "Bible size padding entry 219: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 219 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "20227e98-4d2c-4c44-8159-6d48d87fe7c6",
+      "type": "knowledge",
+      "title": "Bible size padding entry 220: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 220 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "185365b3-8c99-411f-b68d-919781a410ab",
+      "type": "knowledge",
+      "title": "Bible size padding entry 221: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 221 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "016832ba-7fd3-4411-b1af-327b50ab2369",
+      "type": "knowledge",
+      "title": "Bible size padding entry 222: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 222 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f22bd919-bffc-4bf0-9d8f-40b6fce2e9de",
+      "type": "knowledge",
+      "title": "Bible size padding entry 223: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 223 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "8d3dd475-9ae7-4105-a9cd-854ff8cf9946",
+      "type": "knowledge",
+      "title": "Bible size padding entry 224: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 224 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "180d36b0-22ec-4016-a026-eeb73e94fd9f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 225: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 225 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "ed283962-e977-4fe6-9a1d-7c9c1c9ac0fd",
+      "type": "knowledge",
+      "title": "Bible size padding entry 226: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 226 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c9dbbac4-a896-426a-9619-12d89ebcbbf7",
+      "type": "knowledge",
+      "title": "Bible size padding entry 227: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 227 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f24a898b-2cc9-4331-b775-52a07724d2f7",
+      "type": "knowledge",
+      "title": "Bible size padding entry 228: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 228 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3bf72e9b-bbf3-4eb9-9a49-d9ef046d5ae4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 229: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 229 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c046ee4e-52c1-4ed2-b362-bfe2826cb8a1",
+      "type": "knowledge",
+      "title": "Bible size padding entry 230: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 230 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3cebe4bd-ddbf-49f2-aa8d-e4843ddf4b48",
+      "type": "knowledge",
+      "title": "Bible size padding entry 231: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 231 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "516d685b-e976-42ce-947d-9fd49d511d9a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 232: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 232 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "242612b2-9610-431c-8e99-37aef77c37b9",
+      "type": "knowledge",
+      "title": "Bible size padding entry 233: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 233 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "13591d0a-f6d1-4e75-906e-35df0eae9bd3",
+      "type": "knowledge",
+      "title": "Bible size padding entry 234: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 234 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "09fcc8ce-e6c4-4bf1-8a51-61764edd3b47",
+      "type": "knowledge",
+      "title": "Bible size padding entry 235: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 235 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6231f7b5-43f8-475c-a6d3-166e2648ce14",
+      "type": "knowledge",
+      "title": "Bible size padding entry 236: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 236 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e3d79007-d579-4e63-8f60-eae4663a4aef",
+      "type": "knowledge",
+      "title": "Bible size padding entry 237: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 237 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "52ca9c98-8554-41ac-bc86-0b27ba9be245",
+      "type": "knowledge",
+      "title": "Bible size padding entry 238: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 238 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "234cd606-4f67-4c52-b8a9-677dee74354f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 239: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 239 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a6b6f058-950b-4b85-a39d-cabb0463335e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 240: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 240 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "44d18212-a587-4e65-a24d-9fda39188a03",
+      "type": "knowledge",
+      "title": "Bible size padding entry 241: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 241 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "70070fdf-3312-43bf-9e96-43cef0b8f1ab",
+      "type": "knowledge",
+      "title": "Bible size padding entry 242: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 242 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "03aec61a-c078-41db-9e2a-79c7637e41bc",
+      "type": "knowledge",
+      "title": "Bible size padding entry 243: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 243 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "8ad12180-21cf-4565-a375-182c74cf4d01",
+      "type": "knowledge",
+      "title": "Bible size padding entry 244: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 244 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "dc1d0d25-86ff-4fe5-b193-e63e533559af",
+      "type": "knowledge",
+      "title": "Bible size padding entry 245: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 245 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "40a34035-c147-48d9-9dde-64f746afd327",
+      "type": "knowledge",
+      "title": "Bible size padding entry 246: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 246 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "810630c4-73a7-436d-b791-9d26661725fa",
+      "type": "knowledge",
+      "title": "Bible size padding entry 247: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 247 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "bd7c21e8-a56a-476f-9a70-fac52ee64a3e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 248: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 248 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "5103e14c-d617-40ff-8cca-029df82670b1",
+      "type": "knowledge",
+      "title": "Bible size padding entry 249: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 249 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "b30a5434-246a-4aa3-87e7-a8c18481d56e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 250: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 250 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f9527bf8-5bea-44fb-bac1-362322036112",
+      "type": "knowledge",
+      "title": "Bible size padding entry 251: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 251 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2d7aae64-b7f3-4e96-b2bf-87de10160813",
+      "type": "knowledge",
+      "title": "Bible size padding entry 252: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 252 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "0c387eae-dccb-40c0-aff8-58741207df4c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 253: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 253 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4b20c8c7-2f6a-4d82-81bb-896c847b5be6",
+      "type": "knowledge",
+      "title": "Bible size padding entry 254: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 254 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "b295711d-0e09-41fc-951c-07933d2b919e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 255: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 255 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "eb0bc681-f3ea-4213-9a0a-6c6b870c983f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 256: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 256 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "150cdfd7-4fb3-49a3-8f7e-3d1aa847e18e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 257: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 257 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f5759528-f0de-470c-8df8-926c931aadcf",
+      "type": "knowledge",
+      "title": "Bible size padding entry 258: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 258 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "e0b9d0bb-b67a-4b55-acfb-991340f1870c",
+      "type": "knowledge",
+      "title": "Bible size padding entry 259: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 259 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "5362efc4-a43e-4bb5-8e6a-72afdcfa76b0",
+      "type": "knowledge",
+      "title": "Bible size padding entry 260: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 260 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "bf1f9955-25cf-4f84-9e0d-4861103ccebb",
+      "type": "knowledge",
+      "title": "Bible size padding entry 261: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 261 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a16410ce-cc98-4982-a7fc-ca26bf410f5f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 262: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 262 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "eb26d385-38ba-448c-a7fc-3c06021dc525",
+      "type": "knowledge",
+      "title": "Bible size padding entry 263: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 263 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "cf14c7ce-1f69-426f-84d2-dd746a6fecf4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 264: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 264 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "53ef35fb-8f53-4103-aa3e-d21ff86c3564",
+      "type": "knowledge",
+      "title": "Bible size padding entry 265: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 265 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "4bc66294-28ec-45fd-af7d-f35b9693b507",
+      "type": "knowledge",
+      "title": "Bible size padding entry 266: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 266 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "12dbb3f7-d491-4bb2-9384-e179933d31a8",
+      "type": "knowledge",
+      "title": "Bible size padding entry 267: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 267 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a2cefd2f-4b8d-431b-9708-01f0d487738d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 268: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 268 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c749f92c-1e2a-4f14-b9ac-3d4346f01a3f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 269: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 269 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "873efc1e-ad7d-4325-98a1-e1feff530246",
+      "type": "knowledge",
+      "title": "Bible size padding entry 270: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 270 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "6166f9b6-1717-4820-9fc3-b9b25e6bd050",
+      "type": "knowledge",
+      "title": "Bible size padding entry 271: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 271 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "132a22bf-ad40-454b-8ba7-873bbeeac927",
+      "type": "knowledge",
+      "title": "Bible size padding entry 272: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 272 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "7a0f47ce-948a-4cb6-9dbe-000e48622317",
+      "type": "knowledge",
+      "title": "Bible size padding entry 273: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 273 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "99c18288-f5dc-4049-8f71-445261f2cebe",
+      "type": "knowledge",
+      "title": "Bible size padding entry 274: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 274 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "cddcfe99-ec9a-404d-bd91-c430e975cb8e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 275: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 275 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "67fac3cf-f98f-4473-8449-41f8c4c63c63",
+      "type": "knowledge",
+      "title": "Bible size padding entry 276: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 276 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1c0f3f82-5321-4e38-8f2b-70e6fd743c6a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 277: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 277 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3a1ce8a3-0e84-4710-8d02-a663c3a75db4",
+      "type": "knowledge",
+      "title": "Bible size padding entry 278: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 278 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "daa03b7b-853a-4cd6-8527-26f95d712fc1",
+      "type": "knowledge",
+      "title": "Bible size padding entry 279: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 279 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1056a07b-7f22-48f1-b819-11588a0e81d3",
+      "type": "knowledge",
+      "title": "Bible size padding entry 280: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 280 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "f8e54972-4aeb-457b-80b3-fe05a2c0c738",
+      "type": "knowledge",
+      "title": "Bible size padding entry 281: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 281 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "c1e63b45-ad7e-422b-baf1-99aae85e81a8",
+      "type": "knowledge",
+      "title": "Bible size padding entry 282: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 282 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "8c70e38d-72f6-4705-b92a-bd17492cfcab",
+      "type": "knowledge",
+      "title": "Bible size padding entry 283: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 283 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "eb082bc9-dbc5-42dc-bd39-eb60eff402c9",
+      "type": "knowledge",
+      "title": "Bible size padding entry 284: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 284 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2158ff0c-74c5-4a24-832d-1cc260638b0e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 285: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 285 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "658a7950-af13-4ee3-a249-769b5a780509",
+      "type": "knowledge",
+      "title": "Bible size padding entry 286: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 286 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "79a7eb05-6b15-448a-9ad5-9bf13b4bc49d",
+      "type": "knowledge",
+      "title": "Bible size padding entry 287: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 287 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "0d26e160-c5c3-4b4f-94cc-c0d3d04c024e",
+      "type": "knowledge",
+      "title": "Bible size padding entry 288: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 288 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3c645731-d446-4a9e-b2f5-e1fa0670865a",
+      "type": "knowledge",
+      "title": "Bible size padding entry 289: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 289 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1c9e9a51-3287-4e0f-9cbd-1047c1bbdf76",
+      "type": "knowledge",
+      "title": "Bible size padding entry 290: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 290 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "11bd9e89-7ef7-4273-b899-3b019a1734d3",
+      "type": "knowledge",
+      "title": "Bible size padding entry 291: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 291 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "a7971845-c3a6-4885-8cfc-5cb1b5c9512f",
+      "type": "knowledge",
+      "title": "Bible size padding entry 292: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 292 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "3e39deef-77ed-4c46-a356-ce645095da41",
+      "type": "knowledge",
+      "title": "Bible size padding entry 293: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 293 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "1332c5ef-2311-49aa-9ecb-6d772f299172",
+      "type": "knowledge",
+      "title": "Bible size padding entry 294: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 294 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "481b2bcc-e7c5-47cf-8a93-851f3cb69b52",
+      "type": "knowledge",
+      "title": "Bible size padding entry 295: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 295 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "0ba3e721-9e97-4185-84f4-3aee3c6a7b31",
+      "type": "knowledge",
+      "title": "Bible size padding entry 296: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 296 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "39d51e2a-9e2d-4f53-896c-a0f1ab82d154",
+      "type": "knowledge",
+      "title": "Bible size padding entry 297: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 297 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "22859a3d-8bb8-4e21-900c-512c293f1bad",
+      "type": "knowledge",
+      "title": "Bible size padding entry 298: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 298 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "d4f0b929-8477-4a13-8368-847bc17aecf9",
+      "type": "knowledge",
+      "title": "Bible size padding entry 299: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 299 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "2451c310-5ef6-4bb1-b61a-7245bf4d1d38",
+      "type": "knowledge",
+      "title": "Bible size padding entry 300: the Note model lives in src/models/note.ts",
+      "summary": "Padding entry 300 planted on a throwaway proof base branch to make the bible larger than a typical command-output window. The Note model type is declared in src/models/note.ts.",
+      "symbols": [
+        "Note"
+      ],
+      "source_files": [
+        "src/models/note.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "9f1d2c3b-4a5e-4f60-8a7b-0c1d2e3f4a5b",
+      "type": "knowledge",
+      "title": "GET /health answers HTTP 204 with body {\"status\":\"healthy\"}",
+      "summary": "The health check route registered in src/app.ts replies with status code 204 and the JSON body {\"status\":\"healthy\"}; clients must not expect a 200.",
+      "symbols": [
+        "app"
+      ],
+      "source_files": [
+        "src/app.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "demotions": []
+}
