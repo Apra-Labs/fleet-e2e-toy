@@ -138,3 +138,97 @@ describe("GET /health", () => {
     expect(res.body.status).toBe("ok");
   });
 });
+
+function seedNotes(count: number, tags: string[] = [], prefix = "Note"): void {
+  for (let i = 1; i <= count; i++) {
+    const ts = new Date(2020, 0, 1).toISOString();
+    noteStore.create({
+      id: `${prefix}-${i}`,
+      title: `${prefix} ${i}`,
+      content: "body",
+      tags,
+      createdAt: ts,
+      updatedAt: ts,
+    });
+  }
+}
+
+describe("GET /api/notes pagination", () => {
+  it("returns up to 20 notes by default", async () => {
+    seedNotes(25);
+    const res = await request(app).get("/api/notes");
+    expect(res.status).toBe(200);
+    expect(res.body).toHaveLength(20);
+  });
+
+  it("returns the requested slice", async () => {
+    seedNotes(12);
+    const res = await request(app).get("/api/notes?page=2&limit=5");
+    expect(res.status).toBe(200);
+    expect(res.body.map((n: { id: string }) => n.id)).toEqual([
+      "Note-6",
+      "Note-7",
+      "Note-8",
+      "Note-9",
+      "Note-10",
+    ]);
+  });
+
+  it("returns a partial last page", async () => {
+    seedNotes(12);
+    const res = await request(app).get("/api/notes?page=3&limit=5");
+    expect(res.body).toHaveLength(2);
+  });
+
+  it("returns [] for a page beyond the end", async () => {
+    seedNotes(3);
+    const res = await request(app).get("/api/notes?page=5&limit=5");
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual([]);
+  });
+
+  it("applies paging after tag and q filters", async () => {
+    seedNotes(6, ["work"], "Work");
+    seedNotes(6, ["home"], "Home");
+    const tagRes = await request(app).get("/api/notes?tag=work&page=2&limit=4");
+    expect(tagRes.body.map((n: { id: string }) => n.id)).toEqual(["Work-5", "Work-6"]);
+
+    const qRes = await request(app).get("/api/notes?q=home&page=1&limit=4");
+    expect(qRes.body).toHaveLength(4);
+    expect(qRes.body.every((n: { id: string }) => n.id.startsWith("Home"))).toBe(true);
+  });
+
+  it.each(["page=0", "page=abc", "page=1.5", "limit=0", "limit=101", "limit=abc"])(
+    "returns 400 for %s",
+    async (qs) => {
+      const res = await request(app).get(`/api/notes?${qs}`);
+      expect(res.status).toBe(400);
+      expect(res.body.errors).toBeDefined();
+    }
+  );
+});
+
+describe("PUT /api/notes/:id updatedAt", () => {
+  afterEach(() => {
+    jest.useRealTimers();
+  });
+
+  it("updates updatedAt but not createdAt", async () => {
+    const created = await request(app)
+      .post("/api/notes")
+      .send({ title: "Orig", content: "c" });
+    const original = created.body;
+
+    await new Promise((r) => setTimeout(r, 15));
+
+    const res = await request(app).put(`/api/notes/${original.id}`).send({ title: "New" });
+    expect(res.status).toBe(200);
+    expect(res.body.createdAt).toBe(original.createdAt);
+    expect(res.body.id).toBe(original.id);
+    expect(new Date(res.body.updatedAt).toISOString()).toBe(res.body.updatedAt);
+    expect(res.body.updatedAt).not.toBe(original.updatedAt);
+    expect(new Date(res.body.updatedAt).getTime()).toBeGreaterThan(
+      new Date(original.updatedAt).getTime()
+    );
+  });
+});

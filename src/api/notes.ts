@@ -1,17 +1,21 @@
 import { Router, Request, Response } from "express";
 import { v4 as uuidv4 } from "uuid";
 import { noteStore, Note } from "../models/note";
-import { validateCreateInput, validateUpdateInput } from "../utils/validation";
+import { validateCreateInput, validateUpdateInput, validatePaginationQuery } from "../utils/validation";
 
 const router = Router();
 
-// TODO: Add pagination to GET /api/notes (query params: page, limit)
 // TODO: Add input length validation (title max 200 chars, content max 10000 chars)
 // TODO: Return 400 if tags array contains duplicates
-// TODO: Add updatedAt timestamp on PUT (currently not updated)
 
 // List all notes, with optional tag filter and search
 router.get("/", (req: Request, res: Response) => {
+  const paging = validatePaginationQuery(req.query);
+  if (!paging.valid) {
+    res.status(400).json({ errors: paging.errors });
+    return;
+  }
+
   let notes = noteStore.getAll();
 
   const tag = req.query.tag as string | undefined;
@@ -27,7 +31,8 @@ router.get("/", (req: Request, res: Response) => {
     );
   }
 
-  res.json(notes);
+  const start = (paging.page - 1) * paging.limit;
+  res.status(200).json(notes.slice(start, start + paging.limit));
 });
 
 // Get a single note by ID

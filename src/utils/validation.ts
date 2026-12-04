@@ -76,3 +76,35 @@ export function validateUpdateInput(
 
   return { valid: true, data };
 }
+
+export const DEFAULT_PAGE_LIMIT = 20;
+export const MAX_PAGE_LIMIT = 100;
+
+export function validatePaginationQuery(
+  query: Record<string, unknown>
+): { valid: true; page: number; limit: number } | { valid: false; errors: ValidationError[] } {
+  const errors: ValidationError[] = [];
+  let page = 1;
+  let limit = DEFAULT_PAGE_LIMIT;
+
+  if (query.page !== undefined) {
+    const raw = query.page;
+    if (typeof raw !== "string" || !/^\d+$/.test(raw) || Number(raw) < 1) {
+      errors.push({ field: "page", message: "page must be an integer >= 1" });
+    } else {
+      page = Number(raw);
+    }
+  }
+
+  if (query.limit !== undefined) {
+    const raw = query.limit;
+    if (typeof raw !== "string" || !/^\d+$/.test(raw) || Number(raw) < 1 || Number(raw) > MAX_PAGE_LIMIT) {
+      errors.push({ field: "limit", message: `limit must be an integer between 1 and ${MAX_PAGE_LIMIT}` });
+    } else {
+      limit = Number(raw);
+    }
+  }
+
+  if (errors.length > 0) return { valid: false, errors };
+  return { valid: true, page, limit };
+}
