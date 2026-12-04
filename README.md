@@ -34,12 +34,18 @@ npm start       # http://localhost:3000
 
 | Method | Path | Description |
 |--------|------|-------------|
-| GET | `/api/notes` | List all notes (optional: `?tag=`, `?q=`) |
+| GET | `/api/notes` | List notes (optional: `?tag=`, `?q=`, `?page=`, `?limit=`) |
 | GET | `/api/notes/:id` | Get a note by ID |
 | POST | `/api/notes` | Create a note |
 | PUT | `/api/notes/:id` | Update a note |
 | DELETE | `/api/notes/:id` | Delete a note |
 | GET | `/health` | Health check |
+
+### Pagination
+
+`GET /api/notes` is paginated. `page` defaults to 1 and `limit` defaults to 20 (maximum 100), so a request with no query params returns at most 20 notes. Paging is applied after the `tag` and `q` filters. Invalid values (zero, non-numeric, decimal, over the cap, or repeated params) return 400 with `{ "errors": [...] }`. The response is a bare array with no total count.
+
+Updating a note refreshes its `updatedAt`; `createdAt` is never changed.
 
 ## Tech Stack
 
