@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "provenance": {
+    "branch": "main"
+  },
+  "entries": [
+    {
+      "id": "e21a63e4-7fac-4c7a-a6eb-b029a07d5156",
+      "type": "learning",
+      "title": "spawnSync timeout assertions: use error.code ETIMEDOUT, not a killed property",
+      "summary": "In this repo's spawnSync-based e2e tests, the sync result has no 'killed' property (strict TS error); a child killed at the timeout is detected via status null and error.code 'ETIMEDOUT'.",
+      "symbols": [
+        "runEntrypoint"
+      ],
+      "source_files": [
+        "tests/version.test.ts",
+        "src/index.ts"
+      ],
+      "confidence": "CONFIRMED",
+      "updated_at": "2026-12-20T21:38:03.881Z",
+      "source_file_hashes": {
+        "src/index.ts": "2181c58668921df3748a933d156ead207856f452",
+        "tests/version.test.ts": "266643ca4dfdbd87a31fe1eddb40f6d6bc7b8c80"
+      }
+    }
+  ]
+}
