@@ -7,15 +7,14 @@ reset trivial.
 ## Setup
 
 Install all npm dependencies and compile the TypeScript source.
-Start the server in the background on port 3001 using `npm run start:test`.
-Wait until `http://localhost:3001/health` returns 200 before proceeding (retry up to 10 times, 1 second apart).
+If `http://localhost:3001/health` returns 200, the deployment's server is running: use it.
+Otherwise start it with `node scripts/test-server.mjs start` (port 3001, returns once /health answers).
 
 ## Reset
 
-Stop any process listening on port 3001, then start the server again on port 3001.
-Wait until `http://localhost:3001/health` returns 200 before proceeding.
+Run `node scripts/test-server.mjs stop`, then `node scripts/test-server.mjs start`.
 This clears all in-memory data, returning the app to a clean state.
 
 ## Teardown
 
-Stop any process listening on port 3001.
+Run `node scripts/test-server.mjs stop`. It stops only the server that was started with this script.
