@@ -3,7 +3,8 @@
 ## Deploy
 
 Install all npm dependencies, then compile the TypeScript source.
-Start the server in the background on port 3001 using `npm run start:test` and wait a few seconds for it to become ready.
+Start the test server with `node scripts/test-server.mjs start` (it runs in the background on port 3001,
+records its pid in .run/server.pid and returns once /health answers).
 
 ## Smoke test
 
@@ -21,4 +22,10 @@ CI fires automatically on push via `.github/workflows/ci.yml`. It runs lint, tes
 
 ## Teardown
 
-Stop any process listening on port 3001.
+Stops only the server that the Deploy step started. Running it with nothing running is fine.
+
+```
+node scripts/test-server.mjs stop
+```
+
+Check: `node scripts/test-server.mjs check` prints `port 3001 is free`
