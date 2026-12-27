@@ -41,6 +41,10 @@ npm start       # http://localhost:3000
 | DELETE | `/api/notes/:id` | Delete a note |
 | GET | `/health` | Health check |
 
+## CLI
+
+`npm start -- --version` (or `-v`) prints the version and exits without starting the server. See `docs/cli.md`.
+
 ## Tech Stack
 
 Node.js + Express + TypeScript, in-memory store, Jest + supertest for tests.
