@@ -131,6 +131,45 @@ describe("DELETE /api/notes/:id", () => {
   });
 });
 
+describe("GET /api/notes/count", () => {
+  it("returns 0 when the store is empty", async () => {
+    const res = await request(app).get("/api/notes/count");
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ count: 0 });
+  });
+
+  it("tracks created and deleted notes", async () => {
+    const first = await request(app)
+      .post("/api/notes")
+      .send({ title: "One", content: "Body 1", tags: [] });
+    await request(app)
+      .post("/api/notes")
+      .send({ title: "Two", content: "Body 2", tags: [] });
+
+    const two = await request(app).get("/api/notes/count");
+    expect(two.status).toBe(200);
+    expect(two.body).toEqual({ count: 2 });
+
+    await request(app).delete(`/api/notes/${first.body.id}`);
+
+    const one = await request(app).get("/api/notes/count");
+    expect(one.body).toEqual({ count: 1 });
+  });
+
+  it("does not shadow GET /api/notes/:id", async () => {
+    const create = await request(app)
+      .post("/api/notes")
+      .send({ title: "Keep", content: "Body", tags: [] });
+
+    const found = await request(app).get(`/api/notes/${create.body.id}`);
+    expect(found.status).toBe(200);
+    expect(found.body.title).toBe("Keep");
+
+    const missing = await request(app).get("/api/notes/unknown-id");
+    expect(missing.status).toBe(404);
+  });
+});
+
 describe("GET /health", () => {
   it("returns ok status", async () => {
     const res = await request(app).get("/health");
