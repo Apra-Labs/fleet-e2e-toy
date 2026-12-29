@@ -41,6 +41,10 @@ npm start       # http://localhost:3000
 | DELETE | `/api/notes/:id` | Delete a note |
 | GET | `/health` | Health check |
 
+## Utilities
+
+- `src/utils/capitalizeWords.ts` — `capitalizeWords(text)` trims, collapses whitespace and title-cases each word. See `docs/utils-capitalize-words.md`.
+
 ## Tech Stack
 
 Node.js + Express + TypeScript, in-memory store, Jest + supertest for tests.
